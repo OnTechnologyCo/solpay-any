@@ -1,0 +1,30 @@
+{
+  "name": "solpay-any",
+  "version": "1.0.0",
+  "description": "Solana Pay Any-Token Checkout — Merchants price in 9 local fiat currencies (USD, KRW, EUR, JPY, GBP, CAD, AUD, SGD, PHP) and customers pay with any liquid Solana token, powered by CoinGecko API, Jupiter, and Solana Pay QR + Blinks.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node test/integration.test.js"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4"
+  },
+  "keywords": [
+    "solana",
+    "solana-pay",
+    "coingecko",
+    "consumer-app",
+    "checkout",
+    "blinks",
+    "solana-actions",
+    "jupiter",
+    "payments"
+  ],
+  "author": "OnTech (Jungho Na)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
